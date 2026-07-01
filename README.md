@@ -1,20 +1,62 @@
-<<<<<<< HEAD
-# React + Vite
+# Multi-Step Job Application Form 📋
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+A polished multi-step form built with React featuring real-time validation,
+progress tracking, and a review screen before final submission.
 
-Currently, two official plugins are available:
+**Live Demo:** http://localhost:5173/  
+**Built as part of:** 30 Days of React — Day 7
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
+---
 
-## React Compiler
+## Features
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+- 4-step form flow — Personal Info → Role Details → Cover Note → Review
+- Animated progress bar showing current step visually
+- Field-level validation before moving to the next step
+- Error messages appear per field — not just on submit
+- Checkbox-based multi-skill selection
+- Textarea with live character counter (300 char limit)
+- Review screen showing all entered data before submission
+- Success screen with confirmation message after submit
+- Single `handleChange` function handles all input fields
+- Clean component separation — one file per step
 
-## Expanding the ESLint configuration
+---
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
-=======
-# React_JobApplicationForm
->>>>>>> 5e8f313cb1ff0f55eea2207f523afc57c3558559
+## Tech Stack
+
+| Technology | Purpose |
+|---|---|
+| React 18 | UI framework |
+| Vite | Build tool and dev server |
+| CSS | Styling — no external UI library |
+
+---
+
+## Getting Started
+
+### Prerequisites
+- Node.js 18+
+- npm
+
+### Installation
+
+```bash
+# Clone the repository
+git clone https://github.com/yourusername/job-application-form.git
+
+# Navigate into the project
+cd job-application-form
+
+# Install dependencies
+npm install
+
+# Start the development server
+npm run dev
+```
+
+Open `http://localhost:5173` in your browser.
+
+---
+
+
